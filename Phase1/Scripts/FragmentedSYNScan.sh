@@ -1,0 +1,1 @@
+sudo nmap -sS -Pn -n -p 8000 -f -e wlo1 192.168.1.199
