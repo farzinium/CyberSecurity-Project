@@ -32,8 +32,8 @@ The experiments are conducted using Nmap and Wireshark on an isolated, authorize
 
 ## Project Phases
 
-### Phase 1 
-## ICMP Ping Scan
+## Phase 1 
+### ICMP Ping Scan
 
 **Objective:** Discover active hosts on the network using ICMP Echo Requests.
 
@@ -50,7 +50,7 @@ Wireshark display filter:
 icmp
 ```
 
-## — TCP SYN Scan
+### — TCP SYN Scan
 
 **Objective:** Investigate TCP ports and understand the behavior of SYN-based scanning.
 
@@ -68,7 +68,7 @@ Wireshark display filter:
 tcp
 ```
 
-## — TCP Connect Scan
+### — TCP Connect Scan
 
 **Objective:** Analyze TCP Connect scanning and compare its behavior with TCP SYN scanning.
 
